@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--ink:#172e35;--green:#096b69;--paper:white;--line:#dce5e3;--bg:#edf2f0}
+@media(prefers-color-scheme:dark){:root{--ink:#e3ebe8;--green:#80dece;--paper:#162829;--line:#385251;--bg:#101d20}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui;overflow-wrap:anywhere}
+#screen{display:grid;grid-template-columns:246px minmax(0,1fr);max-width:1580px;margin:auto}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:24px 14px}
+strong,h1,td:first-child{font:bold 26px Georgia;color:var(--green)}
+nav button{display:block;width:100%;text-align:left;font-size:13px;margin:5px 0}
+main{padding:24px;background:var(--paper);min-height:100vh}
+header{margin:14px 0;padding:34px;background:#143e38;color:#fff6df;border-radius:8px;border-left:6px solid #cc9855}
+h1{font-size:clamp(32px,5vw,64px);margin:12px 0;color:inherit}
+button,input,select{font:inherit;color:inherit;max-width:100%;padding:9px;border:1px solid var(--line);border-radius:6px;background:var(--paper);margin:2px 0;min-height:44px}
+input[type=checkbox]{min-height:auto;accent-color:var(--green)}
+button,summary,select{cursor:pointer}
+.active,button:hover:enabled{background:var(--green);color:var(--paper)}
+#bar,#quiz:not([hidden]){display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+details,#stats{margin:12px 0;color:var(--green)}
+#legend{font-size:13px}
+table{border-collapse:collapse;width:100%;table-layout:fixed}
+th,td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line)}
+th{background:var(--bg)}
+th:nth-child(1),th:nth-child(3){width:22%}th:nth-child(2){width:14%}th:nth-child(4){width:11%}
+td:first-child{font-size:18px}
+td small{display:block;font:11px system-ui;opacity:.75}
+td button{display:block;font:15px system-ui;width:100%;text-align:left;opacity:1}
+.correct{background:#c5f5df;color:#095538}.wrong{background:#ffd9d7;color:#932e22}
+.unit{display:inline-flex;vertical-align:top;flex-direction:column;align-items:center;max-width:100%;color:#765a91}
+.unit-text{max-width:100%}
+.unit-label{font:bold 10px system-ui}
+.role-S{color:#2263ba}.role-V{color:#bd3942}.role-O,.role-OI{color:#147450}.role-C{color:#8840ad}.role-M{color:#89601c}
+.adj-word,u{text-decoration:underline dotted #b68145 2px}
+@media screen and (prefers-color-scheme:dark){.unit{filter:brightness(1.8) saturate(.75)}}
+#paper{display:none}

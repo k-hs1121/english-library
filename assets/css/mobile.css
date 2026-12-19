@@ -1,0 +1,14 @@
+@media screen and (max-width:960px){
+#screen,table,tbody,tr,td{display:block}
+aside,thead,td:empty{display:none}
+main{padding:12px;background:var(--bg)}
+header{padding:18px}
+select,input{font-size:16px}
+#chapter,#unit,#query{width:100%}
+tr{background:var(--paper);border-radius:10px;padding:14px;margin:10px 0;display:flex;flex-direction:column}
+td{padding:5px 0;border:none}
+td:first-child{font-size:23px}
+td:nth-child(4){font-size:13px;color:var(--green)}
+td:last-child{border-top:1px solid var(--line);padding-top:10px}
+td button{min-height:48px}
+}

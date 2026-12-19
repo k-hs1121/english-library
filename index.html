@@ -1,0 +1,20 @@
+<!doctype html><html lang="ko"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content="#143e38">
+<title>Arthur's English Vocabulary Library</title>
+<link rel=manifest href="manifest.webmanifest"><link rel=apple-touch-icon href="assets/icons/192.png">
+<link rel=stylesheet href="assets/css/main.css"><link rel=stylesheet href="assets/css/mobile.css"><link rel=stylesheet media=print href="assets/css/print.css">
+<body><div id=screen><aside><strong>Arthur’s<br>English Library</strong><nav></nav></aside>
+<main><button hidden id=update>새 버전 열기 ↻</button>
+<select id=unit aria-label="단원"></select><select id=chapter aria-label="챕터"></select>
+<header><small>ARTHUR’S　 /　 ENGLISH STUDY SERIES</small><h1>Vocabulary Library</h1><div id=summary></div></header>
+<div id=bar><button id=book>단어장</button><button id=test>암기 테스트</button>
+<input type=search id=query placeholder="단어 · 뜻 · 예문 검색"><select id=pos aria-label="품사"></select>
+<label><input id=grammar type=checkbox checked> 문장 분석</label></div>
+<div id=quiz hidden><button id=forward>영어 → 뜻</button><button id=reverse>뜻 → 영어</button>
+<select id=filter aria-label="응답 상태"><option value="">모든 문제</option><option value=wrong>오답 노트</option><option value=new>미응답</option></select>
+<button id=retry>오답 재시험</button><button id=shuffle>순서 섞기</button><button id=again>범위 다시 풀기</button></div>
+<details><summary>학습 기록 · 백업 · 인쇄</summary><p id=history></p>
+<button id=download>기록 내보내기</button><button id=upload>기록 가져오기</button><input hidden type=file accept=".json" id=file><button id=reset>전체 기록 초기화</button>
+<p>선택 단원 전체 인쇄 / PDF</p><button data-print=book>단어장</button><button data-print=quiz>빈 시험지</button><button data-print=key>정답지</button></details>
+<p id=legend>S 주어　V 동사　O 목적어　IO 간접목적어　DO 직접목적어　C 보어　M 수식어·부사어　<u>Adj 형용사(품사)</u></p>
+<div id=stats role=status>불러오는 중…</div><article></article></main></div><div id=paper></div>
+<script type=module src="assets/js/app.js"></script></body></html>

@@ -1,0 +1,12 @@
+@page{size:A4 landscape;margin:10mm}
+:root{color-scheme:light;--paper:white;--ink:black;--green:#096b69;--bg:white}
+body{font-size:10pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body:has(#paper:not(:empty)) #screen,aside,main> :not(article){display:none!important}
+#screen,#paper{display:block}
+header{break-after:page;padding:7mm;font-size:10pt}
+header p{margin:4px}
+h1{font-size:28pt}
+h2{break-after:avoid}
+tr{break-inside:avoid}
+td,th{padding:5px}
+td:first-child{font-size:11pt}

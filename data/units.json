@@ -1,0 +1,32 @@
+[
+  {
+    "unit": 1,
+    "file": "unit01.json",
+    "chapters": {
+      "ch-01": "Friendship & Communication · 친구 관계와 의사소통",
+      "ch-02": "Learning a Language · 외국어 학습",
+      "ch-03": "Gradable & Extreme Adjectives · 일반·극단 형용사와 강조 부사",
+      "ch-04": "Opinions & Everyday English · 의견 표현과 일상 회화",
+      "ch-05": "Learning Styles & Writing · 학습 유형과 글쓰기",
+      "ch-06": "Present Simple & Continuous · 현재형·현재진행형에 쓰이는 어휘",
+      "ch-07": "Review & Wordpower · 복습 동사와 yourself 표현",
+      "ch-08": "Additional Vocabulary · 이전 단어장 및 예습 보충 어휘"
+    }
+  },
+  {
+    "unit": 2,
+    "file": "unit02.json",
+    "chapters": {
+      "ch-2a-1": "Job Interviews · 면접과 직장 경험 · 20쪽",
+      "ch-2a-2": "Work & Training · 직업, 채용, 업무 역량 · 21–22쪽",
+      "ch-2b-1": "Technology & Digital Actions · 기술, 앱, 디지털 기기 · 23쪽",
+      "ch-2b-2": "Favourite Apps & Activities · 앱 활용, 사진, 운동, 일상 · 24–25쪽",
+      "ch-2b-3": "Time & Experience · 현재완료·과거형·현재완료진행형 관련 표현 · 21, 25, 30쪽",
+      "ch-2c-1": "Problems & Solutions · 문제 상황과 해결 방법 · 26–27쪽",
+      "ch-2c-2": "Making & Responding to Suggestions · 제안, 공감, 기쁜 소식에 반응하기 · 26–27쪽",
+      "ch-2d-1": "Job Applications & Good News · 지원 이메일, 해외 근무, 좋은 소식 · 28–29쪽",
+      "ch-2d-2": "Adding New Information · 정보 추가 및 이메일 연결 표현 · 29쪽",
+      "ch-2r": "Review & Wordpower: look · 복습 어휘와 look 구동사 · 30쪽"
+    }
+  }
+]
